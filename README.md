@@ -123,3 +123,17 @@ Investigation linkage gaps indicate missing matching records in the available da
 **Shrutika S. Mankar**  
 Aspiring Data Analyst | SQL | Python | Power BI | Business Analytics
 
+## Power BI Dashboard Preview
+
+### 1. Executive Overview
+![Executive Overview](screenshots/01_Executive_Overview.png)
+
+### 2. Supplier & Invoice Risk
+![Supplier & Invoice Risk](screenshots/02_Supplier_Invoice_Risk.png)
+
+### 3. Investigation Management
+![Investigation Management](screenshots/03_Investigation_Management.png)
+
+### 4. Policy Compliance
+![Policy Compliance](screenshots/04_Policy_Compliance.png)
+
